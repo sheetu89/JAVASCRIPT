@@ -12,7 +12,7 @@ console.log("your number is correct");
 }else{
     console.log("your number is not correct");
 } 
-document.title = "JS Introduction";
+document.title = "JS Introdution";
 document.body.style.backgroundColor = "lightblue";
 document.body.style.color = "marjenta";
 console.log("This is a new JavaScript file");
